@@ -1,31 +1,47 @@
 Privacy Policy
-Last updated: August 1, 2026
-This privacy policy governs the use of the Mi Recetario application for Android devices, developed by Azael Martínez.
-What information do we collect? This app does not collect personal information such as name, age, email, precise location, etc.
-Information Storage and Cloud Backup By default, all information (recipes, notes, searches, etc.) is stored locally on the user's device using an internal database. Neither the developer nor third parties have access to this local data.
-The app offers an optional cloud backup and restore feature using Google Drive. If the user chooses to use this feature:
-•	The app will request permission to securely store and retrieve backup files in a private folder within the user's personal Google Drive account.
-•	The processes of uploading a backup to Google Drive or restoring a previous backup are completely manual and must be initiated by the user.
-•	The developer has no access to the user's Google account credentials, their Google Drive files, or the backed-up recipe data.
-•	The data stored in the user's Google Drive is subject to Google's own privacy policies. You can review Google's Privacy Policy here: https://policies.google.com/privacy
-Sharing function
-•	The user can export and share recipes in .pdf or .txt format through external apps like WhatsApp or others.
-•	This function is completely manual and optional, and the app does not automatically send any data.
-•	The shared file contains no personal data, only the content the user has chosen to export.
-Recipe reading and language detection
-•	The app includes a text-to-speech function to help users listen to recipes.
-•	It can also automatically detect the language of the text to read it properly.
-•	These features run locally on the device and do not send data to external servers.
-Internal search
-•	The app includes a local search feature that allows the user to find recipes by name or ingredients.
-•	This search works offline and does not collect user information.
-Use of third-party services The app uses Google AdMob to display ads. This service may collect limited data such as:
-•	Approximate location (based on network)
-•	Device type
-•	Interactions with ads
-This data is collected and managed directly by Google and its partners.
-Cookies and advertising Third-party vendors, including Google, use cookies to show ads based on the user’s previous visits to this or other apps or websites.
-The DoubleClick cookie allows Google and its partners to display ads based on your previous visits. You can disable the use of the DoubleClick cookie for personalized ads by visiting: https://www.google.com/settings/ads
-More information about Google AdMob policy: https://support.google.com/admob/answer/6128543?hl=es-MX
-Changes to this policy Any changes to this Privacy Policy will be notified through an update within the app, indicating the date of the last modification.
+Last updated: December 27, 2026
 
+This privacy policy applies to the Mi Recetario application for Android, developed by Azael Martínez.
+Contact: azaelmafl@hotmail.com
+
+1. Summary
+The developer does not run servers that receive your recipes, photos or account data. Some third-party services used by the app (described below) do collect data.
+
+2. Your recipes and photos
+• Recipes are stored on your device in an internal database.
+• Photos you take for a recipe are saved on your device, in Pictures/Recetario. Images you pick from your gallery stay where they are.
+• If Android's device backup is enabled, Android may include app data in your Google account backup.
+
+3. Camera, images and text recognition
+• The app uses the camera or an image you select to add a photo or to scan a printed recipe.
+• Text recognition runs on your device using Google ML Kit. The developer does not receive your images or the recognized text. ML Kit may send Google diagnostic and usage information.
+
+4. Google sign-in and Google Drive backup (optional)
+• If you link Google Drive, the app receives your name and email address to show which account is signed in. This information is not sent to the developer.
+• Backup and restore are started by you. The backup contains the text of your recipes (not the photo files) and is stored in a private app folder in your own Google Drive.
+• The developer cannot access your Google account or your Drive files.
+
+5. Sharing and exporting
+You can share recipes, export them to PDF or export them as a ZIP file. This only happens when you choose to, and the content goes to the app or destination you select.
+
+6. Reading aloud and language detection
+Language detection runs on your device. Reading aloud uses the text-to-speech engine installed on your device, which has its own privacy terms.
+
+7. Advertising
+Unless you have an active ad-free subscription, the app shows ads through Google AdMob. Google and its partners may collect the advertising ID, IP address and approximate location derived from it, device information, and ad interaction and diagnostic data, and may use them to show personalized ads. You can reset or delete your advertising ID, or turn off ad personalization, in your Android settings or at https://myadcenter.google.com
+More information: https://policies.google.com/technologies/partner-sites
+
+8. In-app purchases
+Purchases, including the optional monthly ad-free subscription, are processed by Google Play. The developer does not receive your payment card details. The app asks Google Play whether the subscription is active and stores that status on your device to turn ads off. You can cancel at any time in Google Play > Payments and subscriptions.
+
+9. Keeping and deleting your data
+• Delete recipes inside the app, or uninstall the app to remove its internal data.
+• Photos saved in Pictures/Recetario remain until you delete them.
+• To delete the Drive backup, open Google Drive settings > Manage apps > Mi Recetario and delete the hidden app data.
+• For questions or requests, write to azaelmafl@hotmail.com
+
+10. Google's privacy policy
+https://policies.google.com/privacy
+
+11. Changes to this policy
+Changes will be published on this page with a new date.
